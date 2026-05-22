@@ -1,0 +1,6 @@
+[monitoring]
+monitoring.example.com
+
+[targets]
+server1.example.com
+server2.example.com

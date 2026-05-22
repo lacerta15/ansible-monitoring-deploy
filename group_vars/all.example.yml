@@ -1,0 +1,13 @@
+---
+prometheus_version: "2.47.0"
+grafana_version:    "10.1.0"
+alertmanager_version: "0.26.0"
+node_exporter_version: "1.6.1"
+
+prometheus_data_dir: /var/lib/prometheus
+prometheus_port: 9090
+grafana_port: 3000
+alertmanager_port: 9093
+
+slack_webhook_url: "https://hooks.slack.com/services/XXX/YYY/ZZZ"
+alert_email: "alerts@example.com"
